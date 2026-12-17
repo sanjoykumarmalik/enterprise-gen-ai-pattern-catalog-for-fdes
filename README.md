@@ -71,7 +71,11 @@ Use the [dependency and compatibility map](book/chapters/87.md) to find prerequi
 
 ## Open Knowledge Initiative
 
-*Enterprise GenAI Pattern Catalog for Forward Deployed Engineers* is an open knowledge initiative. Its goal is to help Forward Deployed Engineers (FDEs), AI engineers, and architects identify, select, compose, implement, and operate enterprise GenAI patterns that solve real-world business problems and deliver measurable business value in production environments.
+*Enterprise GenAI Pattern Catalog for Forward Deployed Engineers* is an open knowledge initiative designed to help Forward Deployed Engineers (FDEs), AI engineers, and architects identify, select, compose, implement, and operate enterprise Generative AI patterns that address real-world business challenges.
+
+Its goal is to equip practitioners with reusable solution patterns, architectural guidance, implementation strategies, and decision frameworks to build scalable, reliable, secure, and cost-effective GenAI systems that deliver measurable business value in production environments.
+
+This book is freely accessible to the global technology community. Readers are encouraged to explore the material, apply the patterns, share the repository, and contribute to its continuous improvement. Attribution to the original repository is appreciated.
 
 ### Open Access
 
@@ -84,7 +88,7 @@ This book is free for everyone.
 
 ### Content Development Philosophy
 
-The book follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, AI engineering practices, technology leadership experience, structured research, and scenario-based learning grounded in practical enterprise challenges.
+The book follows a human-led, AI-generated approach to knowledge development. It draws on enterprise architecture principles, AI engineering practices, technology leadership experience, structured research, and scenario-based learning grounded in practical enterprise challenges.
 
 Generative AI supports knowledge synthesis, exploration of architectural alternatives, pattern development, content drafting, and editorial refinement. Human judgment guides the intellectual direction, pattern classification, architectural reasoning, learning objectives, critical evaluation of ideas, and their applicability to enterprise environments.
 
@@ -120,9 +124,3 @@ The material does not constitute legal, financial, medical, regulatory or compli
 Your feedback and contributions will help make this book a more comprehensive and practical resource for the Forward Deployed Engineering community.
 
 If you find this book helpful, **please ⭐ star this repository** so more Forward Deployed Engineers, architects, AI engineers, and technology practitioners can discover and benefit from it.
-
-## Copyright
-
-Copyright © 2026 Sanjoy Kumar Malik. All rights reserved.
-
-You may read this book and run the code for your own learning. No part of it may be republished or redistributed without the author's written permission.
