@@ -106,15 +106,21 @@ Feedback makes the book better. Suggestions, constructive criticism, and alterna
 
 ## Disclaimer
 
-All materials in this repository, including architectural patterns, reference architectures, diagrams, code snippets, scripts, prompts, templates, datasets, implementation examples and engineering guidance, are provided “as is,” without warranty of any kind, express or implied, for educational and informational purposes only.
+All materials in this repository, including architectural patterns, reference architectures, diagrams, code snippets, scripts, prompts, templates, datasets, implementation examples, and engineering guidance, are provided “as is,” without warranty of any kind, express or implied, for educational and informational purposes only.
 
-All scenarios, calculations, metrics and thresholds are illustrative and require independent assessment, adaptation, validation and testing in the intended environment before production deployment.
+This book has been developed using generative AI under human direction. The materials may contain inaccuracies, omissions, outdated information, or AI-generated errors. No guarantee is made regarding their accuracy, completeness, reliability, suitability, or fitness for any particular purpose.
 
-The author accepts no liability for any damages, financial losses, cloud or API charges, data loss, security incidents, unintended agent actions, incorrect AI-generated outputs, operational disruptions or other consequences arising from the use of or reliance on these materials.
+All scenarios, calculations, metrics, thresholds, and implementation examples are illustrative. Architectural patterns, recommendations, and implementation examples require independent assessment, adaptation, validation, security review, and testing before production deployment.
 
-You use these materials at your own risk and only in environments you own or are authorized to use. You are responsible for independently reviewing, testing, validating and securing all implementations, verifying current technology and service provider capabilities, ensuring compliance with applicable laws, regulatory requirements and organizational policies, managing associated costs and cleaning up any resources created.
+You are responsible for independently reviewing and securing all implementations, verifying current technology and service provider capabilities, protecting sensitive and proprietary information, managing access permissions, ensuring appropriate human oversight of AI-driven actions, and complying with applicable laws, regulatory requirements, contractual obligations, and organizational policies.
 
-The material does not constitute legal, financial, medical, regulatory or compliance advice. Consult qualified professionals and responsible organizational stakeholders wherever appropriate.
+You should use these materials only in environments you own or are authorized to use. You are responsible for managing associated costs, including cloud infrastructure, model inference, API usage, and third-party services, and for cleaning up any resources created.
+
+To the maximum extent permitted by applicable law, the curator, maintainer, and contributors accept no liability for any damages, financial losses, cloud or API charges, data loss, privacy breaches, security incidents, unintended agent actions, incorrect AI-generated outputs, operational disruptions, or other consequences arising from the use of or reliance on these materials.
+
+These materials do not constitute legal, financial, medical, regulatory, or compliance advice. Consult qualified professionals and responsible organizational stakeholders wherever appropriate.
+
+Use these materials at your own risk and exercise independent professional judgment.
 
 ## Gentle Request
 
